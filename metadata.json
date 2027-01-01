@@ -1,0 +1,6 @@
+{
+  "name": "All-in-one Tools",
+  "description": "A luxury Royal Black & Gold utility suite featuring Image Compressor, QR Code Generator, PDF Tools, Age Calculator, and Unit Converter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
