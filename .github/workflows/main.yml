@@ -34,7 +34,7 @@ jobs:
         run: npm install --legacy-peer-deps
       
       - name: Install Capacitor
-        run: npm install @capacitor/core@^8 @capacitor/cli@^8 @capacitor/android@^8
+        run: npm install @capacitor/core@^8 @capacitor/cli@^8 @capacitor/android@^8 --legacy-peer-deps
 
       - name: Create Capacitor config
         run: |
